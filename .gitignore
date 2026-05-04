@@ -1,0 +1,20 @@
+# Visual Studio local cache
+.vs/
+
+# Build outputs
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# SSIS build/deployment outputs
+*.ispac
+
+# User-specific Visual Studio files
+*.user
+*.suo
+*.rsuser
+
+# Logs/temp
+*.log
+*.tmp
